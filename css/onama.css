@@ -1,0 +1,350 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+/* Hero deo */
+.onama-hero {
+    width: 100%;
+    padding: 90px 40px;
+    background-color: #f8f4f4;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.onama-hero-content {
+    max-width: 950px;
+}
+
+.onama-hero h1 {
+    font-size: 46px;
+    color: #8b0000;
+    margin-bottom: 20px;
+}
+
+.onama-hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #333333;
+}
+
+/* Naša priča */
+.onama-prica {
+    width: 100%;
+    padding: 70px 40px;
+    background-color: #ffffff;
+}
+
+.onama-prica-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.onama-prica-tekst h2 {
+    font-size: 38px;
+    color: #8b0000;
+    margin-bottom: 22px;
+}
+
+.onama-prica-tekst p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #333333;
+    margin-bottom: 18px;
+}
+
+.onama-prica-slika img {
+    width: 100%;
+    height: 520px;
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 24px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Deo o ružama */
+.onama-ruze {
+    width: 100%;
+    padding: 70px 40px;
+    background-color: #f8f4f4;
+}
+
+.onama-ruze-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.onama-ruze-content h2 {
+    font-size: 38px;
+    color: #8b0000;
+    margin-bottom: 24px;
+}
+
+.onama-ruze-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333333;
+    margin-bottom: 18px;
+}
+
+/* Vrednosti */
+.onama-vrednosti {
+    width: 100%;
+    padding: 70px 40px;
+    background-color: #ffffff;
+}
+
+.onama-vrednosti-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.onama-vrednosti-content h2 {
+    font-size: 38px;
+    color: #8b0000;
+    margin-bottom: 45px;
+}
+
+.vrednosti-grid {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.vrednost-kartica {
+    background-color: #ffffff;
+    padding: 34px 24px;
+    border-radius: 22px;
+    border: 1px solid #eeeeee;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.vrednost-kartica:hover {
+    transform: translateY(-10px);
+    border-color: #8b0000;
+    box-shadow: 0 16px 35px rgba(139, 0, 0, 0.18);
+}
+
+.vrednost-kartica h3 {
+    font-size: 22px;
+    color: #8b0000;
+    margin-bottom: 16px;
+}
+
+.vrednost-kartica p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444444;
+}
+
+/* Poziv na kontakt */
+.onama-poziv {
+    width: 100%;
+    padding: 70px 40px;
+    background-color: #8b0000;
+    color: #ffffff;
+    text-align: center;
+}
+
+.onama-poziv-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.onama-poziv h2 {
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.onama-poziv p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.onama-dugme {
+    display: inline-block;
+    padding: 14px 30px;
+
+    background-color: #ffffff;
+    color: #8b0000;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+
+    border-radius: 30px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.onama-dugme:hover {
+    transform: translateY(-4px);
+    background-color: #f1e6e6;
+}
+
+
+.onama-poziv-dugmad {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.onama-dugme-sporedno {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+.onama-dugme-sporedno:hover {
+    background-color: #ffffff;
+    color: #8b0000;
+}
+
+.telefon-tekst {
+    margin-top: 18px;
+    font-size: 17px;
+}
+
+
+
+/* Tablet */
+@media (max-width: 992px) {
+    .onama-prica-content {
+        grid-template-columns: 1fr;
+    }
+
+    .vrednosti-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .onama-prica-slika img {
+        height: 430px;
+    }
+}
+
+/* Manji ekrani */
+@media (max-width: 768px) {
+    .onama-hero {
+        padding: 70px 20px;
+    }
+
+    .onama-hero h1 {
+        font-size: 34px;
+    }
+
+    .onama-hero p {
+        font-size: 16px;
+    }
+
+    .onama-prica,
+    .onama-ruze,
+    .onama-vrednosti,
+    .onama-poziv {
+        padding: 55px 20px;
+    }
+
+    .onama-prica-tekst h2,
+    .onama-ruze-content h2,
+    .onama-vrednosti-content h2 {
+        font-size: 31px;
+    }
+
+    .onama-prica-tekst p,
+    .onama-ruze-content p,
+    .onama-poziv p {
+        font-size: 16px;
+    }
+
+    .onama-poziv h2 {
+        font-size: 30px;
+    }
+}
+
+
+
+/* Telefoni */
+@media (max-width: 480px) {
+    .onama-hero {
+        padding: 55px 14px;
+    }
+
+    .onama-hero h1 {
+        font-size: 29px;
+    }
+
+    .onama-prica,
+    .onama-ruze,
+    .onama-vrednosti,
+    .onama-poziv {
+        padding: 45px 14px;
+    }
+
+    .onama-prica-tekst h2,
+    .onama-ruze-content h2,
+    .onama-vrednosti-content h2 {
+        font-size: 26px;
+    }
+
+    .onama-prica-slika img {
+        height: 300px;
+        border-radius: 18px;
+    }
+
+    .vrednosti-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .vrednost-kartica {
+        padding: 30px 22px;
+    }
+
+    .vrednost-kartica h3 {
+        font-size: 20px;
+    }
+
+    .vrednost-kartica p {
+        font-size: 15px;
+    }
+
+    .onama-poziv h2 {
+        font-size: 26px;
+    }
+
+    .onama-dugme {
+        width: 100%;
+        text-align: center;
+    }
+}

@@ -1,0 +1,89 @@
+/* Footer */
+.site-footer {
+    width: 100%;
+    background-color: #8b0000;
+    color: #ffffff;
+}
+
+.footer-content {
+    width: 100%;
+    padding: 40px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-info h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.footer-info p,
+.footer-contact p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.footer-contact a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    width: 100%;
+    padding: 15px 40px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.footer-bottom p {
+    font-size: 14px;
+}
+
+/* Tablet i manji ekrani */
+@media (max-width: 768px) {
+    .footer-content {
+        padding: 30px 20px;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer-info h2 {
+        font-size: 24px;
+    }
+
+    .footer-bottom {
+        padding: 15px 20px;
+    }
+}
+
+/* Telefoni */
+@media (max-width: 480px) {
+    .footer-content {
+        padding: 25px 14px;
+    }
+
+    .footer-info h2 {
+        font-size: 22px;
+    }
+
+    .footer-info p,
+    .footer-contact p {
+        font-size: 15px;
+    }
+
+    .footer-bottom {
+        padding: 14px;
+    }
+
+    .footer-bottom p {
+        font-size: 13px;
+    }
+}

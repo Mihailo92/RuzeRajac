@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+/* Hero deo galerije */
+.galerija-hero {
+    width: 100%;
+    padding: 90px 40px;
+    background-color: #f8f4f4;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.galerija-hero-content {
+    max-width: 900px;
+}
+
+.galerija-hero h1 {
+    font-size: 46px;
+    color: #8b0000;
+    margin-bottom: 20px;
+}
+
+.galerija-hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #333333;
+}
+
+/* Glavna galerija */
+.galerija-section {
+    width: 100%;
+    padding: 50px 40px 70px;
+    background-color: #ffffff;
+}
+
+.galerija-grid {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.galerija-grid img {
+    width: 100%;
+    height: 420px;
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 22px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.galerija-grid img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 16px 35px rgba(139, 0, 0, 0.18);
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .galerija-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galerija-grid img {
+        height: 360px;
+    }
+}
+
+/* Manji ekrani */
+@media (max-width: 768px) {
+    .galerija-hero {
+        padding: 70px 20px;
+    }
+
+    .galerija-hero h1 {
+        font-size: 34px;
+    }
+
+    .galerija-hero p {
+        font-size: 16px;
+    }
+
+    .galerija-section {
+        padding: 35px 20px 55px;
+    }
+
+    .galerija-grid {
+        gap: 18px;
+    }
+
+    .galerija-grid img {
+        height: 320px;
+    }
+}
+
+/* Telefoni */
+@media (max-width: 480px) {
+    .galerija-hero {
+        padding: 55px 14px;
+    }
+
+    .galerija-hero h1 {
+        font-size: 29px;
+    }
+
+    .galerija-section {
+        padding: 28px 14px 45px;
+    }
+
+    .galerija-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .galerija-grid img {
+        height: 300px;
+        border-radius: 18px;
+    }
+}

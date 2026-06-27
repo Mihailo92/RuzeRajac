@@ -1,0 +1,354 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+/* Hero kontakt */
+.kontakt-hero {
+    width: 100%;
+    padding: 90px 40px;
+    background-color: #f8f4f4;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.kontakt-hero-content {
+    max-width: 900px;
+}
+
+.kontakt-hero h1 {
+    font-size: 46px;
+    color: #8b0000;
+    margin-bottom: 20px;
+}
+
+.kontakt-hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #333333;
+}
+
+/* Glavni kontakt deo */
+.kontakt-section {
+    width: 100%;
+    padding: 70px 40px;
+    background-color: #ffffff;
+}
+
+.kontakt-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* Kontakt informacije */
+.kontakt-info,
+.kontakt-forma-box {
+    width: 100%;
+    padding: 38px 32px;
+    border-radius: 24px;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.kontakt-info h2,
+.kontakt-forma-box h2 {
+    font-size: 32px;
+    color: #8b0000;
+    margin-bottom: 28px;
+}
+
+.kontakt-stavka {
+    margin-bottom: 22px;
+}
+
+.kontakt-stavka h3 {
+    font-size: 18px;
+    color: #8b0000;
+    margin-bottom: 6px;
+}
+
+.kontakt-stavka p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333333;
+}
+
+.kontakt-stavka a {
+    color: #333333;
+    text-decoration: none;
+}
+
+.kontakt-stavka a:hover {
+    color: #8b0000;
+    text-decoration: underline;
+}
+
+.kontakt-dugmad {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.kontakt-dugme {
+    display: inline-block;
+    padding: 13px 24px;
+
+    background-color: #8b0000;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+
+    border-radius: 30px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.kontakt-dugme:hover {
+    transform: translateY(-4px);
+    background-color: #650000;
+}
+
+.kontakt-dugme-sporedno {
+    background-color: transparent;
+    color: #8b0000;
+    border: 2px solid #8b0000;
+}
+
+.kontakt-dugme-sporedno:hover {
+    background-color: #8b0000;
+    color: #ffffff;
+}
+
+/* Forma */
+.kontakt-forma {
+    width: 100%;
+}
+
+.forma-grupa {
+    margin-bottom: 20px;
+}
+
+.forma-grupa label {
+    display: block;
+    margin-bottom: 8px;
+
+    font-size: 16px;
+    font-weight: 700;
+    color: #333333;
+}
+
+.forma-grupa input,
+.forma-grupa textarea {
+    width: 100%;
+    padding: 14px 16px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #222222;
+
+    border: 1px solid #dddddd;
+    border-radius: 14px;
+    outline: none;
+    background-color: #ffffff;
+
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.forma-grupa textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.forma-grupa input:focus,
+.forma-grupa textarea:focus {
+    border-color: #8b0000;
+    box-shadow: 0 0 0 3px rgba(139, 0, 0, 0.12);
+}
+
+.kontakt-submit {
+    width: 100%;
+    padding: 15px 24px;
+
+    background-color: #8b0000;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.kontakt-submit:hover {
+    transform: translateY(-4px);
+    background-color: #650000;
+}
+
+.forma-napomena {
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666666;
+}
+
+/* Mapa / lokacija */
+.kontakt-mapa {
+    width: 100%;
+    padding: 70px 40px;
+    background-color: #f8f4f4;
+}
+
+.kontakt-mapa-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.kontakt-mapa h2 {
+    font-size: 38px;
+    color: #8b0000;
+    margin-bottom: 18px;
+}
+
+.kontakt-mapa p {
+    max-width: 800px;
+    margin: 0 auto 35px auto;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #333333;
+}
+
+.mapa-placeholder {
+    width: 100%;
+    min-height: 330px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #ffffff;
+    border: 2px dashed #d8b6b6;
+    border-radius: 24px;
+}
+
+.mapa-placeholder p {
+    margin: 0;
+    color: #8b0000;
+    font-weight: 700;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .kontakt-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Manji ekrani */
+@media (max-width: 768px) {
+    .kontakt-hero {
+        padding: 70px 20px;
+    }
+
+    .kontakt-hero h1 {
+        font-size: 34px;
+    }
+
+    .kontakt-hero p {
+        font-size: 16px;
+    }
+
+    .kontakt-section,
+    .kontakt-mapa {
+        padding: 55px 20px;
+    }
+
+    .kontakt-info,
+    .kontakt-forma-box {
+        padding: 32px 24px;
+    }
+
+    .kontakt-info h2,
+    .kontakt-forma-box h2,
+    .kontakt-mapa h2 {
+        font-size: 31px;
+    }
+
+    .kontakt-mapa p {
+        font-size: 16px;
+    }
+}
+
+/* Telefoni */
+@media (max-width: 480px) {
+    .kontakt-hero {
+        padding: 55px 14px;
+    }
+
+    .kontakt-hero h1 {
+        font-size: 29px;
+    }
+
+    .kontakt-section,
+    .kontakt-mapa {
+        padding: 45px 14px;
+    }
+
+    .kontakt-info,
+    .kontakt-forma-box {
+        padding: 28px 20px;
+        border-radius: 20px;
+    }
+
+    .kontakt-info h2,
+    .kontakt-forma-box h2,
+    .kontakt-mapa h2 {
+        font-size: 26px;
+    }
+
+    .kontakt-dugmad {
+        flex-direction: column;
+    }
+
+    .kontakt-dugme {
+        width: 100%;
+        text-align: center;
+    }
+
+    .forma-grupa input,
+    .forma-grupa textarea {
+        font-size: 15px;
+    }
+
+    .mapa-placeholder {
+        min-height: 260px;
+        border-radius: 18px;
+    }
+}

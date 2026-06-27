@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Kontakt | Grand Gala ruže</title>
+
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/kontakt.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Grand Gala Ruže logo">
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+            <label for="nav-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="galerija.html">Galerija</a></li>
+                <li><a href="onama.html">O nama</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="kontakt-hero">
+            <div class="kontakt-hero-content">
+                <h1>Kontaktirajte nas</h1>
+                <p>
+                    Za porudžbine, saradnju sa prodavnicama i dodatne informacije o sadnicama
+                    Grand Gala ruža, možete nas kontaktirati telefonom, emailom ili putem forme.
+                </p>
+            </div>
+        </section>
+
+        <section class="kontakt-section">
+            <div class="kontakt-content">
+
+                <div class="kontakt-info">
+                    <h2>Podaci za kontakt</h2>
+
+                    <div class="kontakt-stavka">
+                        <h3>Proizvođač</h3>
+                        <p>Predrag Stanisic</p>
+                    </div>
+
+                    <div class="kontakt-stavka">
+                        <h3>Telefon</h3>
+                        <p>
+                            <a href="tel:+381641234567">+381 64 123 4567</a>
+                        </p>
+                    </div>
+
+                    <div class="kontakt-stavka">
+                        <h3>Email</h3>
+                        <p>
+                            <a href="mailto:kontakt@grandgalaruze.rs">kontakt@grandgalaruze.rs</a>
+                        </p>
+                    </div>
+
+                    <div class="kontakt-stavka">
+                        <h3>Lokacija</h3>
+                        <p>Rajac, Srbija</p>
+                    </div>
+
+                    <div class="kontakt-stavka">
+                        <h3>Radno vreme</h3>
+                        <p>Ponedeljak - Subota: 08:00 - 18:00</p>
+                        <p>Nedelja: po dogovoru</p>
+                    </div>
+
+                    <div class="kontakt-dugmad">
+                        <a href="tel:+381641234567" class="kontakt-dugme">Pozovi odmah</a>
+                        <a href="mailto:kontakt@grandgalaruze.rs" class="kontakt-dugme kontakt-dugme-sporedno">Pošalji email</a>
+                    </div>
+                </div>
+
+                <div class="kontakt-forma-box">
+                    <h2>Pošaljite poruku</h2>
+
+                    <form class="kontakt-forma" action="mailto:kontakt@grandgalaruze.rs" method="post" enctype="text/plain">
+                        <div class="forma-grupa">
+                            <label for="ime">Ime i prezime</label>
+                            <input type="text" id="ime" name="ime" placeholder="Unesite ime i prezime" required>
+                        </div>
+
+                        <div class="forma-grupa">
+                            <label for="email">Email adresa</label>
+                            <input type="email" id="email" name="email" placeholder="Unesite email adresu" required>
+                        </div>
+
+                        <div class="forma-grupa">
+                            <label for="telefon">Telefon</label>
+                            <input type="tel" id="telefon" name="telefon" placeholder="Unesite broj telefona">
+                        </div>
+
+                        <div class="forma-grupa">
+                            <label for="poruka">Poruka</label>
+                            <textarea id="poruka" name="poruka" rows="6" placeholder="Napišite poruku..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="kontakt-submit">Pošalji poruku</button>
+                    </form>
+
+                    <p class="forma-napomena">
+                        Napomena: ova forma koristi email aplikaciju korisnika. Kasnije, kada budeš radio backend,
+                        forma može da se poveže da šalje poruke direktno sa sajta.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="kontakt-mapa">
+            <div class="kontakt-mapa-content">
+                <h2>Gde se nalazimo?</h2>
+                <p>
+                    Naše porodično gazdinstvo se nalazi u okolini Rajca. Za tačnu lokaciju i dolazak,
+                    najbolje je da nas prethodno kontaktirate telefonom.
+                </p>
+
+                <div class="mapa-placeholder">
+                    <p>Ovde kasnije možeš dodati Google mapu.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h2>Grand Gala Ruže</h2>
+                <p>Porodično gazdinstvo za uzgoj i prodaju Grand Gala ruža.</p>
+            </div>
+
+            <div class="footer-contact">
+                <p><strong>Proizvođač:</strong> Predrag Stanisic</p>
+                <p><strong>Telefon:</strong> <a href="tel:+381641234567">+381 64 123 4567</a></p>
+                <p><strong>Email:</strong> <a href="mailto:kontakt@grandgalaruze.rs">kontakt@grandgalaruze.rs</a></p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mihailo Jovanovic. Sva prava zadržana.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
